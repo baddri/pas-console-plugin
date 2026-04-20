@@ -79,8 +79,8 @@
     "displayName": "PAS OpenShift Console Plugin",
     "description": "PAS Openshift Console Plugin",
     "exposedModules": {
-      "ExamplePage": "./components/ExamplePage",
-      "CompliancePage": "./components/CompliancePage"
+      "ExamplePage": "./pages/ExamplePage",
+      "CompliancePage": "./pages/CompliancePage"
     },
     "dependencies": {
       "@console/pluginAPI": "^4.21.0"

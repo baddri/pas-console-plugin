@@ -1,5 +1,8 @@
 import { K8sModel, K8sResourceKind } from '@openshift-console/dynamic-plugin-sdk';
 
+export type ComplianceStatus = 'PASS' | 'FAIL' | 'MANUAL' | 'INFO' | 'INCONSISTENT';
+export type ComplianceSeverity = 'low' | 'medium' | 'high' | 'critical';
+
 export interface ComplianceCheckResultKind extends K8sResourceKind {
   apiVersion: 'compliance.openshift.io/v1alpha1';
   kind: 'ComplianceCheckResult';
@@ -11,9 +14,10 @@ export interface ComplianceCheckResultKind extends K8sResourceKind {
     generation: number;
     creationTimestamp: string;
     labels: {
-      'compliance.openshift.io/check-severity': 'low' | 'medium' | 'high' | 'critical';
-      'compliance.openshift.io/check-status': 'PASS' | 'FAIL' | 'MANUAL' | 'INFO' | 'INCONSISTENT';
+      'compliance.openshift.io/check-severity': ComplianceSeverity;
+      'compliance.openshift.io/check-status': ComplianceStatus;
       'compliance.openshift.io/suite': string;
+      'compliance.openshift.io/scan-name': string;
     };
     annotations: Record<string, string>;
   };
