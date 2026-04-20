@@ -2,7 +2,7 @@ import { DocumentTitle, ListPageHeader } from '@openshift-console/dynamic-plugin
 import { Trans, useTranslation } from 'react-i18next';
 import { Content, PageSection } from '@patternfly/react-core';
 import { CheckCircleIcon } from '@patternfly/react-icons';
-import './example.css';
+import './base.css';
 
 export default function ExamplePage() {
   const { t } = useTranslation('plugin__console-plugin-template');
