@@ -1,10 +1,11 @@
 ---
 plugin:
-  name: ""
-  description: ""
-  image: ""
+  name: "pas-console-plugin"
+  description: "Console Plugin untuk PAS Team"
+  image: "quay.io/badricorp/pas-console-plugin:0.1.2"
   imagePullPolicy: IfNotPresent
-  imagePullSecrets: []
+  imagePullSecrets:
+    - name: badri-quay
   replicas: 2
   port: 9443
   securityContext:
